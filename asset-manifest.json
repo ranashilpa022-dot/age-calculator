@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/age-calculator/static/css/main.5112a03b.css",
+    "main.js": "/age-calculator/static/js/main.7744b52a.js",
+    "index.html": "/age-calculator/index.html",
+    "main.5112a03b.css.map": "/age-calculator/static/css/main.5112a03b.css.map",
+    "main.7744b52a.js.map": "/age-calculator/static/js/main.7744b52a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5112a03b.css",
+    "static/js/main.7744b52a.js"
+  ]
+}
